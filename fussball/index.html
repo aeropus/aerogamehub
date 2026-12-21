@@ -903,7 +903,129 @@ const PLAYERS_RAW=[
 ['K. Kvaratskhelia','LW','GE'],['D. Kulusevski','RW','SE'],['A. Isak','ST','SE'],
 ['A. Yıldız','RW','TR'],['H. Çalhanoğlu','CDM','TR'],
 ['D. Alaba','CB','AT'],['X. Shaqiri','RW','CH'],['C. Eriksen','CAM','DK'],
-['O. Zinchenko','LB','UA'],['M. Mudryk','LW','UA'],['C. Ronaldo','ST','PT'],
+['O. Zinchenko','LB','UA'],['M. Mudryk','LW','UA'],['C. Ronaldo','ST','PT'],['W. Mohya','CAM','DE'],
+// Deutschland
+  ['M. Hummels','CB','DE'],
+  ['J. Tah','CB','DE'],
+  ['N. Schlotterbeck','CB','DE'],
+  ['D. Raum','LB','DE'],
+  ['B. Henrichs','RB','DE'],
+  ['P. Groß','CM','DE'],
+  ['A. Stiller','CDM','DE'],
+  ['D. Undav','ST','DE'],
+  ['K. Adeyemi','LW','DE'],
+  ['M. Beier','ST','DE'],
+  ['O. Baumann','GK','DE'],
+  ['A. Nübel','GK','DE'],
+
+  // Frankreich
+  ['W. Saliba','CB','FR'],
+  ['J. Koundé','RB','FR'],
+  ['L. Hernández','LB','FR'],
+  ['A. Tchouaméni','CDM','FR'],
+  ['E. Camavinga','CM','FR'],
+  ['M. Dembélé','ST','FR'],
+  ['B. Barcola','LW','FR'],
+  ['M. Thuram','ST','FR'],
+  ['R. Kolo Muani','ST','FR'],
+  ['M. Konaté','CB','FR'],
+
+  // Spanien
+  ['D. Carvajal','RB','ES'],
+  ['A. Grimaldo','LB','ES'],
+  ['P. Torres','CB','ES'],
+  ['M. Merino','CM','ES'],
+  ['D. Olmo','CAM','ES'],
+  ['F. Torres','RW','ES'],
+  ['M. Oyarzabal','LW','ES'],
+  ['U. Simón','GK','ES'],
+  ['A. Baena','CAM','ES'],
+  ['Pedri','CM','ES'],
+
+  // England
+  ['T. Alexander-Arnold','RB','EN'],
+  ['J. Stones','CB','EN'],
+  ['M. Rashford','LW','EN'],
+  ['A. Gordon','LW','EN'],
+  ['J. Grealish','LW','EN'],
+  ['K. Mainoo','CM','EN'],
+  ['J. Henderson','CDM','EN'],
+  ['A. Ramsdale','GK','EN'],
+  ['N. Pope','GK','EN'],
+  ['O. Watkins','ST','EN'],
+
+  // Brasilien
+  ['Neymar Jr.','LW','BR'],
+  ['Casemiro','CDM','BR'],
+  ['Bruno Guimarães','CM','BR'],
+  ['Rodrygo','RW','BR'],
+  ['Gabriel Jesus','ST','BR'],
+  ['Marquinhos','CB','BR'],
+  ['Danilo','RB','BR'],
+  ['Ederson','GK','BR'],
+
+  // Argentinien
+  ['Á. Di María','RW','AR'],
+  ['P. Dybala','CAM','AR'],
+  ['E. Fernández','CM','AR'],
+  ['A. Mac Allister','CM','AR'],
+  ['N. Otamendi','CB','AR'],
+  ['G. Lo Celso','CAM','AR'],
+
+  // Portugal
+  ['João Félix','CAM','PT'],
+  ['João Cancelo','RB','PT'],
+  ['Rúben Neves','CDM','PT'],
+  ['Diogo Jota','ST','PT'],
+  ['Diogo Costa','GK','PT'],
+
+  // Niederlande
+  ['M. de Ligt','CB','NL'],
+  ['J. Frimpong','RB','NL'],
+  ['M. Depay','ST','NL'],
+  ['X. Simons','CAM','NL'],
+  ['M. van de Ven','CB','NL'],
+  ['B. Verbruggen','GK','NL'],
+
+  // Italien
+  ['F. Chiesa','LW','IT'],
+  ['S. Tonali','CM','IT'],
+  ['F. Dimarco','LB','IT'],
+  ['R. Calafiori','CB','IT'],
+  ['M. Locatelli','CDM','IT'],
+  ['G. Vicario','GK','IT'],
+
+  // Kroatien
+  ['M. Kovačić','CM','HR'],
+  ['M. Brozović','CDM','HR'],
+  ['J. Gvardiol','CB','HR'],
+  ['A. Kramarić','ST','HR'],
+
+  // Weitere Nationen
+  ['A. Griezmann','CAM','FR'],
+  ['R. James','RB','EN'],
+  ['D. Alaba','CB','AT'],
+  ['G. Xhaka','CDM','CH'],
+  ['R. Rodríguez','LB','CH'],
+  ['A. Davies','LB','CA'],
+  ['J. David','ST','CA'],
+  ['S. Chukwueze','RW','NG'],
+  ['P. Daka','ST','ZM'],
+  ['R. Mahrez','RW','DZ'],
+  ['S. Amrabat','CDM','MA'],
+  ['A. Onana','GK','CM'],
+  ['T. Alexander','CB','DK'],
+  ['M. Højlund','ST','DK'],
+  ['A. Griezmann','CAM','FR'],
+  ['M. Icardi','ST','AR'],
+  ['J. Kimmich','CDM','DE'],
+  ['M. Rashford','LW','EN'],
+  ['A. Garnacho','LW','AR'],
+  ['K. Mitoma','LW','JP'],
+  ['T. Kubo','RW','JP'],
+  ['W. Weghorst','ST','NL'],
+  ['A. Taremi','ST','IR'],
+  ['H. Son','LW','KR']
 ];
 
 const PLAYERS=PLAYERS_RAW.map(([name,pos,nat])=>({name,pos,nat,flag:NATIONS[nat]||'🏳️',emoji:POS_EMOJI[pos]||'⚽'}));
